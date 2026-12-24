@@ -16,7 +16,7 @@ Tarayıcılar kullanıcı dokunmadan ses çalınmasına izin vermediği için mo
 import streamlit as st
 
 _CSS = """
-.ses { position:fixed; right:12px; bottom:12px; z-index:999; display:flex; align-items:center; gap:8px; background:#1E2C23; border:1px solid #516757; border-radius:5px; padding:4px 10px 4px 4px; box-shadow:0 2px 8px rgba(10,18,12,.4); }
+.ses { position:fixed; right:12px; bottom:66px; z-index:999; display:flex; align-items:center; gap:8px; background:#1E2C23; border:1px solid #516757; border-radius:5px; padding:4px 10px 4px 4px; box-shadow:0 2px 8px rgba(10,18,12,.4); }
 button { width:34px; height:34px; border:0; border-radius:4px; background:none; color:#F3EEDF; cursor:pointer; display:grid; place-items:center; padding:0; }
 button:hover { background:#33483A; }
 button:focus-visible, input:focus-visible { outline:3px solid #7FB0C4; outline-offset:1px; }
