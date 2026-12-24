@@ -27,7 +27,7 @@ CSS = f"""
 :root {{ --murekkep:#1F271E; --kagit:#F6F1E4; --kagit2:#E8E0CC; --cizgi:#B9AF97; --orman:#2B3D31; --koyu:#1E2C23; --yosun:#5E7446; --toprak:#CF9A3A; --kiremit:#A0432B; --arduvaz:#3F5A68; }}
 [data-testid="stHeader"], [data-testid="stSidebar"], [data-testid="stExpandSidebarButton"], [data-testid="stStatusWidget"], footer {{ display:none !important; }}
 .stApp {{ background:var(--orman) url("{_DESEN}"); }}
-[data-testid="stMainBlockContainer"] {{ max-width:1240px; padding:16px 22px 84px; }}
+[data-testid="stMainBlockContainer"] {{ max-width:1240px; padding:16px 22px 124px; }}
 [data-testid="stMain"] p, [data-testid="stMain"] li, [data-testid="stMain"] label {{ color:var(--murekkep); font-weight:500; line-height:1.55; }}
 [data-testid="stMain"] strong {{ font-weight:700; }}
 [data-testid="stMain"] h1, [data-testid="stMain"] h2, [data-testid="stMain"] h3 {{ font-family:Alegreya,serif; font-weight:800; color:var(--murekkep); line-height:1.12; padding:0; letter-spacing:-.005em; }}
@@ -98,7 +98,7 @@ CSS = f"""
 .kod {{ font:800 clamp(3.4rem,9vw,5.6rem)/1 Alegreya,serif; letter-spacing:.12em; color:var(--kiremit); font-variant-numeric:lining-nums; }}
 .liste {{ width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }} .liste td, .liste th {{ border:0; border-bottom:1px solid #CFC6AE; padding:8px 10px; text-align:right; }} .liste td:nth-child(2), .liste th:nth-child(2) {{ text-align:left; overflow-wrap:anywhere; }} .liste td:nth-child(1) {{ font:800 1.2rem Alegreya,serif; text-align:left; width:2.4em; font-variant-numeric:lining-nums; }} .liste .ben {{ background:#EFE0B6; }}
 [class*="st-key-efekt_yeri"], .st-key-efektler {{ display:none; }} .st-key-ses_yeri {{ position:absolute; height:0; }}
-[data-testid="stToastContainer"] {{ top:auto !important; bottom:68px !important; }}
+[data-testid="stToastContainer"] {{ top:auto !important; bottom:120px !important; }}
 
 /* Hareketler */
 @keyframes yuvarlan {{ 0% {{ transform:translate(-90px,-50px) rotate(-420deg); opacity:0; }} 30% {{ opacity:1; }} 100% {{ transform:none; }} }}
@@ -108,7 +108,7 @@ CSS = f"""
 .yuvarlan {{ animation:yuvarlan .7s cubic-bezier(.2,.7,.3,1) backwards; }} .cevir {{ animation:cevir .55s ease-out backwards; }} .dus, .kart-oyun {{ animation:dus .4s ease-out backwards; }}
 .titre {{ animation:titre .4s ease-in-out; }}
 @media (max-width:640px) {{
-  [data-testid="stMainBlockContainer"] {{ padding:8px 10px 84px; }} [class*="st-key-kagit"] {{ padding:18px 16px 20px; }}
+  [data-testid="stMainBlockContainer"] {{ padding:8px 10px 124px; }} [class*="st-key-kagit"] {{ padding:18px 16px 20px; }}
   .sahne::before {{ background:linear-gradient(0deg, rgba(20,30,23,.94) 45%, rgba(20,30,23,.15)); }} .sahne {{ min-height:320px; }} .sahne > div {{ padding:18px; }}
   .st-key-sonuc_satiri [data-testid="stHorizontalBlock"] {{ flex-wrap:nowrap; gap:4px; }} .st-key-sonuc_satiri [data-testid="stColumn"] {{ min-width:0 !important; }} .st-key-sonuc_satiri .yuz {{ width:64px; height:64px; }}
   [data-testid="stMain"] .katex-display {{ font-size:.8em; overflow-x:auto; overflow-y:hidden; padding:4px 0; }}
