@@ -1,0 +1,49 @@
+# Olasılık Kasabası: orman, taş, ahşap ve kâğıt paleti
+[theme]
+base = "light"
+primaryColor = "#A0432B"
+backgroundColor = "#F6F1E4"
+secondaryBackgroundColor = "#E8E0CC"
+textColor = "#1F271E"
+borderColor = "#B9AF97"
+font = "SourceSans"
+headingFont = "Alegreya"
+baseFontSize = 17
+baseFontWeight = 500
+
+[[theme.fontFaces]]
+family = "Alegreya"
+url = "app/static/alegreya-latin-wght-normal.woff2"
+weight = "400 900"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Alegreya"
+url = "app/static/alegreya-latin-ext-wght-normal.woff2"
+weight = "400 900"
+style = "normal"
+unicodeRange = "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+
+[[theme.fontFaces]]
+family = "SourceSans"
+url = "app/static/source-sans-3-latin-wght-normal.woff2"
+weight = "200 900"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "SourceSans"
+url = "app/static/source-sans-3-latin-ext-wght-normal.woff2"
+weight = "200 900"
+style = "normal"
+unicodeRange = "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
